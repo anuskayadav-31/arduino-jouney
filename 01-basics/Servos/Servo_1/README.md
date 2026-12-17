@@ -5,11 +5,11 @@
 Controlling servo
 ## Circuit
 
-![Circuit](images/circuit.jpg)
+![Circuit]
 
 ## Result
 
-![Working circuit](images/working.jpg)
+![Working circuit]
 
 ## Demo
 
