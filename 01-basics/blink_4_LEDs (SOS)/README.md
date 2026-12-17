@@ -16,8 +16,6 @@ Try_1: (https://drive.google.com/file/d/1puVUY6IJzdfVLqRi0ymprPkHXc4CEv9Y/view?u
 
 ## Demo
 
-[Watch the demonstration video](YOUR_VIDEO_LINK)
-
 ## What I learned
 
 -Series connection (same column)

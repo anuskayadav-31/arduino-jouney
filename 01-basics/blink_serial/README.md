@@ -6,11 +6,7 @@ To display a message when the LED is on/off
 
 ## Circuit
 
-![Circuit](images/circuit.jpg)
-
 ## Result
-
-![Working circuit](images/working.jpg)
 
 ## Demo
 
@@ -19,8 +15,6 @@ https://drive.google.com/file/d/1gcKTFLeJDT_8OFoDdKnLkn2AzR4P3hzS/view?usp=shari
 
 
 ## What I learned
-
-
 
 ## Problems faced:
 

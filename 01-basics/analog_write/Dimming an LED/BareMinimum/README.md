@@ -1,5 +1,3 @@
-
-
 ## Objective
 
 Dimming a LED using potentiometer

@@ -26,8 +26,3 @@ void loop() {
   myServo.write(servoAngle);
   delay(dt);
 }
-
-//First movement: a noise that brings it to zero position, aligning with the x-axis
-//Second movement: to 180
-
-//2. Now, take input from user what angle they want it to rotate to

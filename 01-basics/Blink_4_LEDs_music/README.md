@@ -6,8 +6,6 @@ Blink 4 LEDs with Song
 
 ## Circuit
 
-![Circuit]()
-
 ## Result
 
 ![Working circuit]
@@ -16,11 +14,9 @@ Blink 4 LEDs with Song
 
 ## Demo
 
-[Watch the demonstration video](YOUR_VIDEO_LINK)
+-integrated two lines from song (Dim ta dim ta tara dere na.. Ghar More Pardeshiya)
 
 ## What I learned
-
--integrated two lines from song (Dim ta dim ta tara dere na.. Ghar More Pardeshiya)
 
 ## Problems faced:
 

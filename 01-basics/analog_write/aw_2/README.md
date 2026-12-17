@@ -6,7 +6,7 @@ Blink an LED such that it goes from dim to bright and repeats
 
 ## Circuit
 
-![Circuit]
+
 
 ## Result
 
@@ -16,7 +16,6 @@ Try_1: (https://drive.google.com/file/d/1d6ygeWzm5iT4IgaAUqGFJmFn6QKacger/view?u
 
 ## Demo
 
-[Watch the demonstration video](YOUR_VIDEO_LINK)
 
 ## What I learned
 
@@ -24,5 +23,4 @@ Try_1: (https://drive.google.com/file/d/1d6ygeWzm5iT4IgaAUqGFJmFn6QKacger/view?u
 
 
 ## Problems faced:
--
 
